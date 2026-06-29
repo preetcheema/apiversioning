@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:5000
+### List the discovered versions
+GET {{baseUrl}}/api-explorer/versions
+
+### Fetch the v1 document
+GET {{baseUrl}}/openapi/v2.json
+
+### get all products
+GET {{baseUrl}}/api/products
+
+
+### get product by id
+GET {{baseUrl}}/api/products/2
+
+### get all products
+GET {{baseUrl}}/api/v1/products
+
+
+### get all productsby uri
+GET {{baseUrl}}/api/v1.1/products
+
+### get product by url
+GET {{baseUrl}}/api/v1.1/products/2
+
+### get all productsby uri - v2
+GET {{baseUrl}}/api/v2/products
+
+### get product by url v2
+GET {{baseUrl}}/api/v2/products/2
+
